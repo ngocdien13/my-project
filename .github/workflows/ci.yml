@@ -73,7 +73,7 @@ jobs:
 
     - name: Pull from GHCR, push to ECR
       env:
-        ECR_IMAGE: ${{ steps.ecr.outputs.registry }}/my-app
+        ECR_IMAGE: ${{ steps.ecr.outputs.registry }}/java-app
       run: |
         docker pull $IMAGE:${{ github.sha }}
         docker tag $IMAGE:${{ github.sha }} $ECR_IMAGE:${{ github.sha }}
