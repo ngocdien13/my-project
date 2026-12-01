@@ -26,6 +26,6 @@ public class App {
 
     @GetMapping("/")
     public String getStatus() {
-        return "OK";
+        return "diễn đẹp zai";
     }
 }
